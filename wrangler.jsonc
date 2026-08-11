@@ -1,0 +1,15 @@
+{
+  // Имя проекта — станет частью адреса сайта
+  "name": "moy-pervyy-sayt",
+
+  // Файл с кодом
+  "main": "src/index.js",
+
+  // Дата версии движка Cloudflare
+  "compatibility_date": "2026-07-01",
+
+  // Сбор логов и статистики
+  "observability": {
+    "enabled": true
+  }
+}
